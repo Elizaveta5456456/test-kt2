@@ -1,6 +1,4 @@
-# Petstore API Testing
-
-Тесты для API Petstore (https://petstore.swagger.io/)
+Тесты для https://petstore.swagger.io/
 
 ## Файлы проекта
 
@@ -21,13 +19,13 @@ pip install -r requirements.txt
 ## Запуск
 
 ```bash
-# Все тесты
+Все тесты
 python run_tests.py
 
-# Демонстрация
+Демонстрация
 python demo.py
 
-# Отдельные API
+Отдельные API
 python user_api.py
 python store_api.py
 ```
